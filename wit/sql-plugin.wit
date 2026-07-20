@@ -1,0 +1,8 @@
+package wasi-sql:mybatis-plugin;
+
+world sql-transformer {
+    export generate-count: func(sql: string, pk: string) -> result<string, string>;
+    export generate-pagination: func(sql: string, page: u32, page-size: u32, sort: string) -> result<string, string>;
+    export generate-pagination-sorted: func(sql: string, page: u32, page-size: u32, sort-json: string, strategy: string) -> result<string, string>;
+    export to-es-dsl: func(sql: string, config: string) -> result<string, string>;
+}

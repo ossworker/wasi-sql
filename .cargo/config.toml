@@ -1,0 +1,6 @@
+[build]
+# Default target for guest crate
+# target = "wasm32-wasip1"
+
+[target.wasm32-wasip1]
+rustflags = ["-C", "target-feature=+simd128", "-C", "opt-level=3"]

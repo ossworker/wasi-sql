@@ -1,0 +1,9 @@
+[package]
+name = "wasi-sql-host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wasmtime = "46"
+wasmtime-wasi = "46"
+anyhow = "1"

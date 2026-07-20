@@ -1,0 +1,13 @@
+[package]
+name = "wasi-sql-guest-p1"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasi-sql-core = { path = "../core" }
+lol_alloc = "0.4"
+serde = { workspace = true }
+serde_json = { workspace = true }

@@ -1,0 +1,23 @@
+[package]
+name = "wasi-sql-core"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["count", "pagination", "es_dsl"]
+count = []
+pagination = []
+es_dsl = ["serde", "serde_json"]
+
+[dependencies]
+sqlparser = { workspace = true }
+serde = { workspace = true, optional = true }
+serde_json = { workspace = true, optional = true }
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+serde_json = { workspace = true }
+
+[[bench]]
+name = "sql_transform"
+harness = false

@@ -1,0 +1,15 @@
+[workspace]
+members = ["core", "guest-p1", "guest-p2", "host"]
+resolver = "2"
+
+[workspace.dependencies]
+sqlparser = { version = "0.62" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
